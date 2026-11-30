@@ -61,6 +61,7 @@
 | [1084-sales-analysis-iii](https://github.com/omkumarray/LEETCODE/tree/master/1084-sales-analysis-iii) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/omkumarray/LEETCODE/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/omkumarray/LEETCODE/tree/master/1148-article-views-i) |
+| [1321-restaurant-growth](https://github.com/omkumarray/LEETCODE/tree/master/1321-restaurant-growth) |
 | [1341-movie-rating](https://github.com/omkumarray/LEETCODE/tree/master/1341-movie-rating) |
 | [1407-top-travellers](https://github.com/omkumarray/LEETCODE/tree/master/1407-top-travellers) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/omkumarray/LEETCODE/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
